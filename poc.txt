@@ -664012,6 +664012,7 @@
 ./poc/cve/CVE-2026-12696-wpforo-7a4ab215-c5ee-4841-858a-e5e8d3199fb2.yaml
 ./poc/cve/CVE-2026-12697-wpforo-35ec9787-81f2-46c9-98d7-29095181a531.yaml
 ./poc/cve/CVE-2026-12698-wpforo-19ec4be7-200d-418b-8af2-8460edbc817a.yaml
+./poc/cve/CVE-2026-126988-contact_form_entries-b23ff2d7-abd2-403c-a9e0-1f3e1b2b1069.yaml
 ./poc/cve/CVE-2026-127002-rsvp-e2321240-d1cd-45ec-8389-0a158b12bd59.yaml
 ./poc/cve/CVE-2026-127003-rsvp-d738de6a-a76a-4b66-a59f-223e6561b500.yaml
 ./poc/cve/CVE-2026-127011-foxtool-07a99e43-77a1-4d29-a768-24ad776a8922.yaml
@@ -674240,6 +674241,7 @@
 ./poc/cve/CVE-2026-57707-simple_business_directory_pro-58754a10-1914-48ce-87b1-3ca566f4e894.yaml
 ./poc/cve/CVE-2026-57708-contact_form_entries-495804c2-1870-4d64-9a5a-166b01ed7b0e.yaml
 ./poc/cve/CVE-2026-57709-membership_for_woocommerce-0cee20a7-3730-4ee8-85db-79d9d2e9e4c4.yaml
+./poc/cve/CVE-2026-5771-loco_translate-f5bb1931-e593-48be-9ee1-aa08b2380535.yaml
 ./poc/cve/CVE-2026-57710-woowbot_pro_max-938b8a4f-96cf-488d-8fd9-116caa929ccf.yaml
 ./poc/cve/CVE-2026-57711-supportcandy-222fab17-65bf-43af-9a42-475fd2643a69.yaml
 ./poc/cve/CVE-2026-57712-wpzoom_portfolio-f4213452-33f7-46d4-ab4a-544a9bef475a.yaml
@@ -859002,6 +859004,7 @@
 ./poc/other/contact_form_entries-901da3fd-930f-4253-978b-93e9b1d5e902.yaml
 ./poc/other/contact_form_entries-9e345e3a-a3d4-4533-b8bb-90795f991cbc.yaml
 ./poc/other/contact_form_entries-9e345e3a-a3d4-4533-b8bb-90795f991cbc_1.yaml
+./poc/other/contact_form_entries-b23ff2d7-abd2-403c-a9e0-1f3e1b2b1069.yaml
 ./poc/other/contact_form_entries-c4528b63-8d8e-44a4-a71f-2ad1636ac93c.yaml
 ./poc/other/contact_form_entries-c4528b63-8d8e-44a4-a71f-2ad1636ac93c_1.yaml
 ./poc/other/contact_form_entries-cc1e9778-2860-4e3c-a2e4-28f10d585fed.yaml
@@ -928411,6 +928414,7 @@
 ./poc/other/loco_translate-59a238fc-6385-4389-898a-c044177e1e81.yaml
 ./poc/other/loco_translate-6b83527a-aedd-4cc5-9416-1cbdfc2b8850.yaml
 ./poc/other/loco_translate-9571a2f3-d148-4e9b-8837-b8d212418613.yaml
+./poc/other/loco_translate-f5bb1931-e593-48be-9ee1-aa08b2380535.yaml
 ./poc/other/loco_translate-f9ff3058-a08c-40ed-b756-81e703b2277a.yaml
 ./poc/other/loco_translate-faa6c744-7586-47ee-b2ce-af972ee8b4f7.yaml
 ./poc/other/lodash.yaml
@@ -970430,6 +970434,7 @@
 ./poc/other/recaptcha_jetpack-a1652672-a429-4aac-8931-993de4079114.yaml
 ./poc/other/recaptcha_jetpack-b16a9a96-9be2-40cd-95d4-e3ce118ce2e1.yaml
 ./poc/other/recaptcha_woo-0fcf5f9b-e2a2-4907-9af2-02d935d25193.yaml
+./poc/other/recce.yaml
 ./poc/other/recencio-book-reviews-fec332bbcb67f4dd4e1d0795af385412.yaml
 ./poc/other/recencio-book-reviews-fec332bbcb67f4dd4e1d0795af385412_1.yaml
 ./poc/other/recencio-book-reviews-fec332bbcb67f4dd4e1d0795af385412_2.yaml
@@ -998515,6 +998520,7 @@
 ./poc/other/syncfusion-cdn-csp-bypass_3.yaml
 ./poc/other/synchroedit.yaml
 ./poc/other/synchrony_payments-7814d40f-35ac-4a4c-9a77-70877e2bd103.yaml
+./poc/other/syncope.yaml
 ./poc/other/syncserver-panel.yaml
 ./poc/other/syncserver-panel_1.yaml
 ./poc/other/syncserver-panel_1_1.yaml
@@ -1011478,6 +1011484,7 @@
 ./poc/other/uncanny_automator-bd0d8661-4725-41dd-88ce-8e94e285d5b8.yaml
 ./poc/other/uncanny_automator-ddcd86ba-97c2-4ce1-8721-210039338028.yaml
 ./poc/other/uncanny_automator-f9661fa8-1c69-433b-8e18-039000e7d6e7.yaml
+./poc/other/uncanny_automator.yaml
 ./poc/other/uncanny_automator_pro-74e8259b-b702-4cdd-a0ec-4fed255069c9.yaml
 ./poc/other/uncanny_automator_pro-8571b80b-a76d-4ade-98c9-c0bd44eee344.yaml
 ./poc/other/uncanny_automator_pro-8d9720e0-444a-4611-ab8f-33ad005749d5.yaml
