@@ -23478,6 +23478,7 @@
 ./poc/auth/keyring_2.yaml
 ./poc/auth/keyring_3.yaml
 ./poc/auth/keyring_4.yaml
+./poc/auth/keyrock.yaml
 ./poc/auth/keys-js.yaml
 ./poc/auth/keys-js_1.yaml
 ./poc/auth/keys-js_2.yaml
@@ -662016,6 +662017,7 @@
 ./poc/cve/CVE-2026-109590-tour_booking_manager-2100f72a-ff75-4429-8dc6-be5b6e3c84cb.yaml
 ./poc/cve/CVE-2026-109592-desktop_mode-a62e499d-6520-4bad-963a-ff7619daa5f8.yaml
 ./poc/cve/CVE-2026-1096-best_wp_google_map-b3219b17-03b8-44c3-bf35-36b8b7457f8a.yaml
+./poc/cve/CVE-2026-109618.yaml
 ./poc/cve/CVE-2026-109684-ameliabooking-92663d4a-da6f-433b-afe9-13c6c17c69fa.yaml
 ./poc/cve/CVE-2026-109685-link_whisper-acfdda37-dfeb-41ef-b873-fdcd8c1417d1.yaml
 ./poc/cve/CVE-2026-109686-link_whisper-7cf65364-c728-43f7-82eb-4cd443bee938.yaml
@@ -866918,6 +866920,7 @@
 ./poc/other/dapr_dashboard.yaml
 ./poc/other/dapr_dashboard_2.yaml
 ./poc/other/dapr_dashboard_3.yaml
+./poc/other/daptin.yaml
 ./poc/other/dar-8000-10_firmware.yaml
 ./poc/other/dar-8000-10_firmware_1.yaml
 ./poc/other/dar-8000-10_firmware_2.yaml
@@ -955599,6 +955602,7 @@
 ./poc/other/phoenix-media-rename_2.yaml
 ./poc/other/phoenix-media-rename_3.yaml
 ./poc/other/phoenix-media-rename_4.yaml
+./poc/other/phoenix.yaml
 ./poc/other/phoenix_media_rename-c9032d18-203b-42d5-93d3-2d18c49a00e1.yaml
 ./poc/other/phoenix_media_rename-d75d0f16-015b-49cd-a0d1-41e007fc7398.yaml
 ./poc/other/phonenumber.yaml
@@ -980032,6 +980036,7 @@
 ./poc/other/sensu-panel_4.yaml
 ./poc/other/sensu-panel_5.yaml
 ./poc/other/sensu-panel_6.yaml
+./poc/other/sensu_go.yaml
 ./poc/other/sentence_to_seo-add32c06-90d0-466f-b176-aaae55cf03fb.yaml
 ./poc/other/sentient-0728e7ac-2091-41de-90a0-e231c4b99ab0.yaml
 ./poc/other/sentient-5f9d660be3fc5cb62d14232deb8e59fa.yaml
