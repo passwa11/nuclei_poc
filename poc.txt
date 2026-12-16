@@ -662221,6 +662221,7 @@
 ./poc/cve/CVE-2026-109208-learnpress-4ac1ddf0-9164-45a8-b1dc-e684b1b4b447.yaml
 ./poc/cve/CVE-2026-109209-all_in_one_video_gallery-cc6b1fa7-d5f9-4aec-860e-067c26745450.yaml
 ./poc/cve/CVE-2026-109211-wp_slimstat-d1717e66-c741-499b-8f49-699ccd4cd42a.yaml
+./poc/cve/CVE-2026-109212-thegem_elementor-35d90363-5828-437a-873a-a1eca72064f9.yaml
 ./poc/cve/CVE-2026-109214-wp_user_frontend-ca1837a4-ea04-4a82-aadb-43e9cff28833.yaml
 ./poc/cve/CVE-2026-109215-litespeed_cache-8bf9b130-bb1e-43fc-b5c9-337646b8976e.yaml
 ./poc/cve/CVE-2026-109216-meta_box-7a8948f5-8bcf-48f2-b3a6-bfa24ba9bef0.yaml
@@ -662451,6 +662452,7 @@
 ./poc/cve/CVE-2026-110653-latepoint-61fbc1dd-06c9-409b-8cad-3f350b38dfc3.yaml
 ./poc/cve/CVE-2026-110662-mxchat_basic-0b284bf9-8720-4417-9433-be147b06023a.yaml
 ./poc/cve/CVE-2026-110664-wpdm_premium_packages-20042ecf-a8fd-4b36-80d9-d338c8795433.yaml
+./poc/cve/CVE-2026-110683-rsvpmaker-5f681f7d-2ec1-4ac1-9ecb-ee8193553899.yaml
 ./poc/cve/CVE-2026-110691-wporlogin-f3f3c30c-65c9-4838-97c4-3bc4eefc8e52.yaml
 ./poc/cve/CVE-2026-110692-powerpack_lite_for_elementor-72de1ac3-8007-4c9b-b4c5-aa54c1896ab1.yaml
 ./poc/cve/CVE-2026-110701-cp_multi_view_calendar-12f2d3d3-4cc1-4569-9183-62f4841e72f7.yaml
@@ -663981,6 +663983,7 @@
 ./poc/cve/CVE-2026-123120-gateland-08c57dbe-34dc-42dc-939c-e355e1322efd.yaml
 ./poc/cve/CVE-2026-123122-checkout_files_upload_woocommerce-b23b0260-6312-4a8d-ba0f-ce252711d148.yaml
 ./poc/cve/CVE-2026-123124-woo_yapay-bcb34d78-1bc7-4830-b761-434b06ecc988.yaml
+./poc/cve/CVE-2026-123126-export_wp_page_to_static_html-c2a6657d-631c-4403-8a0c-0902bacfe075.yaml
 ./poc/cve/CVE-2026-123128-gembooking-168ecee3-4b06-444d-9703-dc33293d4a90.yaml
 ./poc/cve/CVE-2026-123129-event_tickets_manager_for_woocommerce-953a0aa5-552b-44df-935d-719c1eae9d98.yaml
 ./poc/cve/CVE-2026-123131-gembooking-68549c3d-b52f-42c4-bf80-976c08ea6665.yaml
@@ -664094,6 +664097,8 @@
 ./poc/cve/CVE-2026-12407-e2pdf-ee4c5d34-74cb-443b-9323-90580dbe675e.yaml
 ./poc/cve/CVE-2026-124072-wp_user_frontend-c10ba276-cf8d-49ce-b66c-81b64a6ec780.yaml
 ./poc/cve/CVE-2026-124073-featured_image_from_url-8e214022-3a95-4cf2-8767-5616933c23fd.yaml
+./poc/cve/CVE-2026-124075-gforms_addon_for_country_and_state_selection-5b003442-2afe-4009-a26c-3d605169d01c.yaml
+./poc/cve/CVE-2026-124076-wp_affiliate_disclosure-b9de57f4-6d80-4bde-9eb3-2bf6ba649211.yaml
 ./poc/cve/CVE-2026-12408-slim_seo-6e6603a0-8f35-49fb-a517-ba6344538c4d.yaml
 ./poc/cve/CVE-2026-12409-page_builder_add-a2b2dd36-eca8-4d80-80f5-783f9402dd3c.yaml
 ./poc/cve/CVE-2026-12415-invoice_creator-ee045d0d-101a-4ae2-b209-4a4865eec195.yaml
@@ -664444,6 +664449,7 @@
 ./poc/cve/CVE-2026-12598-loginpress_pro-bef61f05-a2dc-4f61-a5da-7161a9912196.yaml
 ./poc/cve/CVE-2026-125983-wp_svg_images-b5adcebb-394a-48c4-b8a7-931244200eac.yaml
 ./poc/cve/CVE-2026-125984-wp_svg_images-dd6ea512-03ad-4a5e-862d-673222b24553.yaml
+./poc/cve/CVE-2026-125989-event_post-db5da3aa-e6e4-490f-803c-e1b15ca2af8b.yaml
 ./poc/cve/CVE-2026-125999-widget_manager_light-17d9a196-b5b1-4ffb-bc39-64dfa9f86c8e.yaml
 ./poc/cve/CVE-2026-126004-js_support_ticket-47c1cbaa-f5af-4e87-be2b-aef6674f43e0.yaml
 ./poc/cve/CVE-2026-126005-fv_wordpress_flowplayer-8085b041-42a1-4b00-b3fa-0cdeb9ba6c00.yaml
@@ -664772,6 +664778,7 @@
 ./poc/cve/CVE-2026-129091-grandprix_core-e2bd9073-c5a8-42d9-8459-8944fa6cee14.yaml
 ./poc/cve/CVE-2026-129095-wp_to_buffer-46b032e8-d11b-42d0-9693-ad06d8aeba09.yaml
 ./poc/cve/CVE-2026-129096-themify_builder-7bdaaf45-4811-4d53-bdd7-a0af1ed059b1.yaml
+./poc/cve/CVE-2026-129097-cloudinary_image_management_and_manipulation_in_the_cloud_cdn-95771683-f6ad-43e2-a416-412658fadd33.yaml
 ./poc/cve/CVE-2026-1291-meow_gallery-3386ea07-9c61-4b54-a451-1178ca6325cb.yaml
 ./poc/cve/CVE-2026-129131.yaml
 ./poc/cve/CVE-2026-129138-fluentform-2ae12a90-a833-45c1-b65a-9dcaa655565f.yaml
@@ -665234,11 +665241,13 @@
 ./poc/cve/CVE-2026-132198-wp_google_maps-4f4760cd-d5c3-41da-b835-1699efdb6849.yaml
 ./poc/cve/CVE-2026-132201-wordpress_tooltips-8d935dde-6fe5-4f0d-8baf-7eb220691677.yaml
 ./poc/cve/CVE-2026-132204-cartasi_x_pay-1a74e9be-773f-4f0f-8163-3342912c4186.yaml
+./poc/cve/CVE-2026-132205-yith_woocommerce_subscription-1c2836a0-bd3d-4f76-96c0-2c5a8c88755d.yaml
 ./poc/cve/CVE-2026-132206-taskbuilder-198e9fe5-ca09-466e-afdb-29393a6de3a3.yaml
 ./poc/cve/CVE-2026-132207-broken_link_notifier-32d0139a-17da-4b64-97cc-6cc9f2eebe82.yaml
 ./poc/cve/CVE-2026-132222-print_google_cloud_print_gcp_woocommerce-da805620-ce11-46a6-8639-b90f3e485bf3.yaml
 ./poc/cve/CVE-2026-132223-wp_dashboard_notes-afd4d208-689a-4e03-9713-6d03ed2dc3ee.yaml
 ./poc/cve/CVE-2026-132227-woolentor_addons-cfe32c10-5938-4097-8649-e0e893f5d98f.yaml
+./poc/cve/CVE-2026-132228-wordpress_popup-f763e5fb-effe-4b15-a4e1-711341808d3c.yaml
 ./poc/cve/CVE-2026-132253-wpdatatables-cde06127-d6f2-43fd-89ac-e48152c4ba96.yaml
 ./poc/cve/CVE-2026-13226-groundhogg-f2ba40d9-2d37-453a-a731-078f1de1fc69.yaml
 ./poc/cve/CVE-2026-13228-latepoint-8f9db3b8-dd37-4d8b-b041-50b453858a39.yaml
@@ -665600,6 +665609,8 @@
 ./poc/cve/CVE-2026-135626-simple_membership-0e71c156-9259-4490-9d4a-b2df645891a3.yaml
 ./poc/cve/CVE-2026-135627-simple_membership-8010de75-785c-4a51-b521-330576081b42.yaml
 ./poc/cve/CVE-2026-135630-premmerce_woocommerce_brands-af9da293-bb72-475d-8af7-7ec85608323b.yaml
+./poc/cve/CVE-2026-135632-forminator-20932c41-9322-4bd4-84ab-cdd809e95565.yaml
+./poc/cve/CVE-2026-135635-make_paths_relative-d87a6b65-92b8-47ed-be7e-87ff6fcb01ff.yaml
 ./poc/cve/CVE-2026-135641-wp_job_portal-36882d99-ba85-42b7-b53e-5776d9b984bb.yaml
 ./poc/cve/CVE-2026-135643-smart_grid_gallery-50d69bfe-edd2-415f-a598-7e1d191c2a07.yaml
 ./poc/cve/CVE-2026-135644-ali2woo_lite-a28b36d3-02d9-45bf-932a-c3962642b22f.yaml
@@ -665898,6 +665909,7 @@
 ./poc/cve/CVE-2026-136152-prevent_direct_access-7df84eeb-8090-4148-ab48-fd7d256b677f.yaml
 ./poc/cve/CVE-2026-136152.yaml
 ./poc/cve/CVE-2026-136206-export_woocommerce-2a1c2103-7c0d-4f2f-bb60-65608b8979a8.yaml
+./poc/cve/CVE-2026-136207-email_encoder_bundle-6d0c5b10-68b1-41ee-8a81-1c41f039a990.yaml
 ./poc/cve/CVE-2026-136211-xagio_seo-cdfd6c5e-5b28-49fe-bad2-14ca854910e7.yaml
 ./poc/cve/CVE-2026-136212-lastudio_element_kit-1cc40c31-1048-45b1-85bf-42f85b9330cd.yaml
 ./poc/cve/CVE-2026-136213-otter_blocks-086131f8-18e1-4df5-bd7f-19eccf832ad1.yaml
@@ -665928,6 +665940,7 @@
 ./poc/cve/CVE-2026-136525-support_genix_lite-b827f9bc-6292-4db7-964c-f7649bd192c3.yaml
 ./poc/cve/CVE-2026-136527-full_width_responsive_slider_wp-81f22241-39d7-4321-bb12-13ea4e704395.yaml
 ./poc/cve/CVE-2026-136528-pagbank_connect-847d5a41-4347-4618-bc81-d4e927555b3d.yaml
+./poc/cve/CVE-2026-136529-basepress-cd7e208e-6ea4-4114-bb17-9531e8befc4b.yaml
 ./poc/cve/CVE-2026-136530-fv_player-51a17c77-e504-4a04-8465-235b8a641c45.yaml
 ./poc/cve/CVE-2026-136531-woo_pensopay-731ad920-6ac5-429f-826f-445c38c47d21.yaml
 ./poc/cve/CVE-2026-136532-woocommerce_checkout_manager-22eb3fbb-218a-4fad-a2bd-85ba931e2319.yaml
@@ -665940,6 +665953,7 @@
 ./poc/cve/CVE-2026-136588-essential_real_estate-d88fc813-0e8b-44ef-9e40-1701535a3f14.yaml
 ./poc/cve/CVE-2026-136589-mw_wp_form-100ccbee-8a40-4151-9119-e659f30d29cc.yaml
 ./poc/cve/CVE-2026-136591-wp_travel_engine-46da6f46-a5ff-4174-a72f-443fcadded7f.yaml
+./poc/cve/CVE-2026-136593-baqend-75ca5eca-0d54-4b68-b764-5375d178f4bf.yaml
 ./poc/cve/CVE-2026-136594-quick_paypal_payments-9d3178ed-b98a-41e5-a8a0-7dc252b9b5d0.yaml
 ./poc/cve/CVE-2026-136595-erp-f2660e52-92d3-4cb1-a54c-6039e20fbf79.yaml
 ./poc/cve/CVE-2026-136596-gd_bbpress_tools-e8d6e874-4714-499b-a241-5f51fca1c01e.yaml
@@ -665947,6 +665961,7 @@
 ./poc/cve/CVE-2026-136599-cubewp_framework-e83984da-7098-4bbb-90ac-e1b89ffafb7b.yaml
 ./poc/cve/CVE-2026-136600-check_email-043ba1ac-6b58-46ef-ab0d-7935dd0f9e92.yaml
 ./poc/cve/CVE-2026-136603-wp_first_letter_avatar-f0aea336-d694-41dc-b061-6fcaa3a79aee.yaml
+./poc/cve/CVE-2026-136605-wp_extra-edee32b5-f0b5-4fc8-9a41-02cf78b8a1ad.yaml
 ./poc/cve/CVE-2026-136607-geodirectory-d70bc72a-fb6e-4c41-9d5c-c351aaa98a3d.yaml
 ./poc/cve/CVE-2026-136608-greenshift_animation_and_page_builder_blocks-e9de9340-d7eb-401a-b55e-1f09af9f5d5c.yaml
 ./poc/cve/CVE-2026-136609-culqi_checkout-0bdb0773-9393-451e-891d-739d6232158a.yaml
@@ -666311,6 +666326,7 @@
 ./poc/cve/CVE-2026-140122-pdf_print-835697f6-ad64-426a-a421-7635077c7da1.yaml
 ./poc/cve/CVE-2026-140258-computer_repair_shop-8549d6db-a21c-4475-b3f9-dd4205d34ad6.yaml
 ./poc/cve/CVE-2026-140273-ameliabooking-e00e1d88-a98e-46b2-8b08-4a38c9e174b5.yaml
+./poc/cve/CVE-2026-140282-ai_content_generation-4c12ac11-3de8-4c50-957b-1a43fc1beceb.yaml
 ./poc/cve/CVE-2026-14029-groundhogg-fb7fd98d-de1d-4b06-b769-92df40bc1873.yaml
 ./poc/cve/CVE-2026-140348.yaml
 ./poc/cve/CVE-2026-1404-ultimate_member-ba62b804-f101-4e29-8304-fb2b7dad333c.yaml
@@ -666523,6 +666539,7 @@
 ./poc/cve/CVE-2026-142461-sunshine_photo_cart-f0d3915f-56ab-441f-9283-86ca6304f9a7.yaml
 ./poc/cve/CVE-2026-142462-wp_post_views-a8fe1d1a-002f-45b8-a31d-0699269d0349.yaml
 ./poc/cve/CVE-2026-142463-extensions_leaflet_map-f835ab98-c521-4b6b-9f79-30b26b3ff109.yaml
+./poc/cve/CVE-2026-142469-ai_content_generation-ef9a8d6d-e8ad-4773-8e8f-6bc7cd20e34c.yaml
 ./poc/cve/CVE-2026-142483-hezarfen_for_woocommerce-b9224fda-b3ae-417a-b120-967dbbd4d376.yaml
 ./poc/cve/CVE-2026-142484-gptranslate-9b454f80-abb6-472b-91d1-58b704044f25.yaml
 ./poc/cve/CVE-2026-14249-request_a_quote-5a349c4f-d2e7-47af-9013-3cfa496b3b8c.yaml
@@ -666873,6 +666890,7 @@
 ./poc/cve/CVE-2026-146629-noakes_menu_manager-a14eaff6-d139-4a3e-9e9b-d6042678e839.yaml
 ./poc/cve/CVE-2026-146632-export_wp_users_xml_csv-6e9af6ba-7714-4143-853b-e2017b74788a.yaml
 ./poc/cve/CVE-2026-146672-decorator_woocommerce_email_customizer-027a39b0-6f98-45f7-8493-991ba8b2c15f.yaml
+./poc/cve/CVE-2026-146673-woo_order_export_lite-15bb4303-914b-43be-bd41-cf2b1b8fa0e3.yaml
 ./poc/cve/CVE-2026-146735-wp_photo_album_plus-bdfeac24-f53d-4750-a419-1ab09fc8a0d8.yaml
 ./poc/cve/CVE-2026-146736-kivicare_clinic_management_system-b96e726b-8b69-49df-9892-f8d3582fb668.yaml
 ./poc/cve/CVE-2026-146741-redux_framework-14b94874-ccdc-43ef-af26-d59a0f5b8fe8.yaml
@@ -666908,8 +666926,10 @@
 ./poc/cve/CVE-2026-147720-error_log_viewer-678ee169-ee90-446e-af70-d210173e35b6.yaml
 ./poc/cve/CVE-2026-147721-woo_product_bundle-8619d270-d2ed-4c5d-95aa-b8d5490e18c7.yaml
 ./poc/cve/CVE-2026-147722-wpglobus-47505a4a-206a-48ac-b92e-f90487713e67.yaml
+./poc/cve/CVE-2026-147726-fusion_builder-5be00dfe-c7d4-4dfb-ad54-7076ba7914b5.yaml
 ./poc/cve/CVE-2026-147758-fakerpress-c3e507ac-1a84-4dc8-ad93-df201e10db36.yaml
 ./poc/cve/CVE-2026-147764-smart_slider_3-7313dbc0-19f2-42de-9dd8-82401a70f621.yaml
+./poc/cve/CVE-2026-147781-mp3_music_player_by_sonaar-33976b84-c6cb-4e11-a5e9-2f6722ae1970.yaml
 ./poc/cve/CVE-2026-147789-themify_builder-c0c7e4fc-1227-4eab-b5b8-55307b19b96d.yaml
 ./poc/cve/CVE-2026-147791.yaml
 ./poc/cve/CVE-2026-147805-ameliabooking-e4703d18-0e69-4e4d-996a-c25aea2b7de7.yaml
@@ -667119,6 +667139,8 @@
 ./poc/cve/CVE-2026-14962-elex_request_a_quote-9f36e16a-d8e1-4315-ab7a-4d55373a7537.yaml
 ./poc/cve/CVE-2026-149688-recipe_card_blocks_by_wpzoom-3976d382-d5f3-4f7a-a692-8fb711729988.yaml
 ./poc/cve/CVE-2026-149698-post_type_transfer-cfb676d0-8c12-4121-a835-e0bef02ac3e3.yaml
+./poc/cve/CVE-2026-149705-mp3_music_player_by_sonaar-756ed286-3027-4cbd-ac2e-d021c54b957e.yaml
+./poc/cve/CVE-2026-149709-social_networks_auto_poster_facebook_twitter_g-32e18721-8123-4d23-9623-39b75627f8b0.yaml
 ./poc/cve/CVE-2026-149745-easy_optimizer-845f56d2-44f3-4a14-9855-3d4ef63a944b.yaml
 ./poc/cve/CVE-2026-14975-wp_file_download-2b99e525-c1d3-463d-8b87-b7d7fdd535d1.yaml
 ./poc/cve/CVE-2026-149760-wte_elementor_widgets-6076b6ea-d5f5-4a4c-95c5-ab49c63d4ccd.yaml
@@ -667129,6 +667151,7 @@
 ./poc/cve/CVE-2026-149846-redux_framework-fceff2ab-2849-41f3-bfdc-ead8a7e6af2f.yaml
 ./poc/cve/CVE-2026-149866-custom_checkout_fields_for_woocommerce-e1bc3912-cc45-41ec-b29f-628609002cb7.yaml
 ./poc/cve/CVE-2026-14987-give-bdd0ba4b-56f1-4f4b-95f7-28c911c8de09.yaml
+./poc/cve/CVE-2026-149884-gamipress-2f46ef38-0a32-44fa-969e-266e14750ed4.yaml
 ./poc/cve/CVE-2026-149888-groundhogg-f81dbaa1-9211-4404-8a11-26922792b662.yaml
 ./poc/cve/CVE-2026-14989-gdpr_cookie_consent-6045c4fd-60ed-4771-93f4-d4df41ef888b.yaml
 ./poc/cve/CVE-2026-1499-local_sync-11bb7190-023b-45e1-99a5-7313c489ef45.yaml
@@ -667219,6 +667242,7 @@
 ./poc/cve/CVE-2026-15161-ninja_forms_excel_export-e9ab836b-2798-43bd-b43b-8b7c7e81d42f.yaml
 ./poc/cve/CVE-2026-15162-object_sync_for_salesforce-78f964a7-bed3-435e-94c5-750883a0c836.yaml
 ./poc/cve/CVE-2026-151635-groundhogg-dd3880ee-0709-4d48-8118-4a7608aabde8.yaml
+./poc/cve/CVE-2026-151637-wpzoom_portfolio-f93d35b8-bb18-4731-9e73-0ad0acce7b49.yaml
 ./poc/cve/CVE-2026-151679-cryptx-b3a126c7-0bec-47f2-9668-649b95967c9f.yaml
 ./poc/cve/CVE-2026-151749-buddypress_media-c2d5de9d-f3c6-445a-a5d1-d0b6edae718b.yaml
 ./poc/cve/CVE-2026-15178-fluentform-10f5eef7-ea2f-44ee-8907-da53ced19180.yaml
@@ -667275,6 +667299,8 @@
 ./poc/cve/CVE-2026-15283-wpvivid_backup_mainwp-2083fdf7-e251-4162-b38f-8dab4395a8a7.yaml
 ./poc/cve/CVE-2026-15284-king_addons-349ba9de-69b3-42fb-aeba-c3a24280547f.yaml
 ./poc/cve/CVE-2026-15285-the_plus_addons_for_elementor_page_builder-3c3217f9-67e5-488d-b80a-49a61678fb98.yaml
+./poc/cve/CVE-2026-152857-vikappointments-4cb12e99-4836-4134-88f7-590adb747038.yaml
+./poc/cve/CVE-2026-152858-events_made_easy-9c26005c-185a-4dd0-bd40-df209537cd6c.yaml
 ./poc/cve/CVE-2026-15286-kadence_blocks-6e739eb4-6b8b-4bc7-a1e6-790180668c93.yaml
 ./poc/cve/CVE-2026-15287-buddypress_media-7a2420ca-e079-429b-b1f1-47bf1d0a9f71.yaml
 ./poc/cve/CVE-2026-15288-sureforms-8b0e0f22-de42-4da9-a0c1-ae41ba57be03.yaml
@@ -722187,6 +722213,7 @@
 ./poc/exposed/CVE-2025-22552-affiliate_disclosure_statement-c565f455-6c83-42af-9f79-dcf4d03320a8_1.yaml
 ./poc/exposed/CVE-2025-22771-sensitive_chinese_words_scanner-444f6a49-9d7a-4661-bab7-06d16f5f0317.yaml
 ./poc/exposed/CVE-2025-49344-sensitive_tag_cloud-aed630d4-7f8b-4b42-8209-aa8a536349da.yaml
+./poc/exposed/CVE-2026-124076-wp_affiliate_disclosure-b9de57f4-6d80-4bde-9eb3-2bf6ba649211.yaml
 ./poc/exposed/CellPower Agent backend info exposure.yaml
 ./poc/exposed/CellPower-Agent-backend-info-exposure-4e456546.yaml
 ./poc/exposed/CellPower-Agent-backend-info-exposure-c60b2000.yaml
@@ -727589,6 +727616,7 @@
 ./poc/exposed/wp_affiliate_disclosure-39fb0499-9ab4-4a2f-b0db-ece86bcf4d42.yaml
 ./poc/exposed/wp_affiliate_disclosure-3fda31fa-efc9-44b9-99ba-9e3e23aa2ee0.yaml
 ./poc/exposed/wp_affiliate_disclosure-5e38ee27-30a4-45be-bab6-a3e65ada215f.yaml
+./poc/exposed/wp_affiliate_disclosure-b9de57f4-6d80-4bde-9eb3-2bf6ba649211.yaml
 ./poc/exposed/wpeprivate-config-disclosure.yaml
 ./poc/exposed/wpeprivate-config-disclosure_1.yaml
 ./poc/exposed/wpeprivate-config-disclosure_2.yaml
@@ -756527,6 +756555,7 @@
 ./poc/microsoft/CVE-2026-1239-ninja_forms-973ebafc-85c0-4cc5-b307-2fdb0a4a7577.yaml
 ./poc/microsoft/CVE-2026-12400-flowforms-7f4e6133-f833-4da2-af4a-e7e7fcedfe3c.yaml
 ./poc/microsoft/CVE-2026-12404-nex_forms_express_wp_form_builder-ecf39f38-a476-47a8-a632-986b851895a6.yaml
+./poc/microsoft/CVE-2026-124075-gforms_addon_for_country_and_state_selection-5b003442-2afe-4009-a26c-3d605169d01c.yaml
 ./poc/microsoft/CVE-2026-12421-arforms-19e48549-8a28-4626-b0b5-b781cd01fa5b.yaml
 ./poc/microsoft/CVE-2026-124218-drag_and_drop_file_upload_for_elementor_forms-ee73bfb0-843c-4b4a-b513-3980c1cefac1.yaml
 ./poc/microsoft/CVE-2026-12424-arforms-23a50221-af0c-46e6-94d5-1d07f6b6fb01.yaml
@@ -824077,9 +824106,11 @@
 ./poc/other/ai_content-165f988d-ec6d-44f7-8884-23aedc2fcb08_1.yaml
 ./poc/other/ai_content_creator-09ac79b4-f072-4f15-9f4d-89d0bcdf8fa3.yaml
 ./poc/other/ai_content_creator-09ac79b4-f072-4f15-9f4d-89d0bcdf8fa3_1.yaml
+./poc/other/ai_content_generation-4c12ac11-3de8-4c50-957b-1a43fc1beceb.yaml
 ./poc/other/ai_content_generation-5347f988-6ee3-4e9b-ab55-4debe074aa12.yaml
 ./poc/other/ai_content_generation-5347f988-6ee3-4e9b-ab55-4debe074aa12_1.yaml
 ./poc/other/ai_content_generation-b74c99e7-e7e4-4bb6-a1e5-3ff7047400cd.yaml
+./poc/other/ai_content_generation-ef9a8d6d-e8ad-4773-8e8f-6bc7cd20e34c.yaml
 ./poc/other/ai_content_generator-2b38f102-e3ad-4715-99d0-ef8524e5c455.yaml
 ./poc/other/ai_content_generator-2b38f102-e3ad-4715-99d0-ef8524e5c455_1.yaml
 ./poc/other/ai_content_pipelines-b93214ec-5738-4f10-b48c-1d74aad52acb.yaml
@@ -836353,6 +836384,7 @@
 ./poc/other/bannerman_4.yaml
 ./poc/other/baqend-541f227f-2e17-4209-b440-fb94892e572f.yaml
 ./poc/other/baqend-541f227f-2e17-4209-b440-fb94892e572f_1.yaml
+./poc/other/baqend-75ca5eca-0d54-4b68-b764-5375d178f4bf.yaml
 ./poc/other/barberry-eaa59ec3-1c53-4e9c-acff-7921fca7cf3c.yaml
 ./poc/other/barclaycart-6ce4896ac137717d0706a80f2d6cfc3b.yaml
 ./poc/other/barclaycart-6ce4896ac137717d0706a80f2d6cfc3b_2.yaml
@@ -836590,6 +836622,7 @@
 ./poc/other/basepress-b399d1b9d3433f311449d6446109e42f_3.yaml
 ./poc/other/basepress-cc4ec554-f7f5-4c0a-9f86-8d5c74bfe0ab.yaml
 ./poc/other/basepress-cc4ec554-f7f5-4c0a-9f86-8d5c74bfe0ab_1.yaml
+./poc/other/basepress-cd7e208e-6ea4-4114-bb17-9531e8befc4b.yaml
 ./poc/other/basepress-fe5a963c-df35-4e6e-a381-10e0eb638304.yaml
 ./poc/other/basepress-migration-tools-9b0c0bbbe2323f2615b25ac1350c43da.yaml
 ./poc/other/basepress-migration-tools-9b0c0bbbe2323f2615b25ac1350c43da_1.yaml
@@ -856488,6 +856521,7 @@
 ./poc/other/cloudinary_1.yaml
 ./poc/other/cloudinary_2.yaml
 ./poc/other/cloudinary_3.yaml
+./poc/other/cloudinary_image_management_and_manipulation_in_the_cloud_cdn-95771683-f6ad-43e2-a416-412658fadd33.yaml
 ./poc/other/cloudlog-panel.yaml
 ./poc/other/cloudlog-panel_1.yaml
 ./poc/other/cloudlog-panel_2.yaml
@@ -883785,6 +883819,7 @@
 ./poc/other/email_encoder_bundle-52ac7e85-0a01-41f0-b753-7858a859705f_1.yaml
 ./poc/other/email_encoder_bundle-69025975-9fb7-47a7-9dea-68f4c01d5fdc.yaml
 ./poc/other/email_encoder_bundle-69025975-9fb7-47a7-9dea-68f4c01d5fdc_1.yaml
+./poc/other/email_encoder_bundle-6d0c5b10-68b1-41ee-8a81-1c41f039a990.yaml
 ./poc/other/email_encoder_bundle-78da1f88-2446-4ea5-9437-a118324ab6c2.yaml
 ./poc/other/email_encoder_bundle-78da1f88-2446-4ea5-9437-a118324ab6c2_1.yaml
 ./poc/other/email_encoder_bundle-7d98034d-e91e-4f37-8309-621555fcf309.yaml
@@ -889171,6 +889206,7 @@
 ./poc/other/events_made_easy-914e17ce-ab09-4e9f-9466-0ed21712cf66_1.yaml
 ./poc/other/events_made_easy-9a4488c8-7138-4046-88ea-84f9462eec93.yaml
 ./poc/other/events_made_easy-9a4488c8-7138-4046-88ea-84f9462eec93_1.yaml
+./poc/other/events_made_easy-9c26005c-185a-4dd0-bd40-df209537cd6c.yaml
 ./poc/other/events_made_easy-bb80d586-1f49-4497-93e4-f27b3c26c53c.yaml
 ./poc/other/events_made_easy-d2550461-2546-4dc4-85ff-decf2fca3f10.yaml
 ./poc/other/events_made_easy-d2550461-2546-4dc4-85ff-decf2fca3f10_1.yaml
@@ -898588,6 +898624,7 @@
 ./poc/other/forminator-1afb94ab-b3ba-4598-8ff4-f9ffc6717371.yaml
 ./poc/other/forminator-1e4fdc0f-585a-488e-8df9-9bbd1dca824f.yaml
 ./poc/other/forminator-1ee5868f-7240-45ca-9f8a-b1489b2cc21c.yaml
+./poc/other/forminator-20932c41-9322-4bd4-84ab-cdd809e95565.yaml
 ./poc/other/forminator-20d61c99dac10ae7d3652e9d1ee54244.yaml
 ./poc/other/forminator-20d61c99dac10ae7d3652e9d1ee54244_1.yaml
 ./poc/other/forminator-20d61c99dac10ae7d3652e9d1ee54244_2.yaml
@@ -900941,6 +900978,7 @@
 ./poc/other/fusion_builder-1d89246a-6828-43f7-962f-6b75b9afe698.yaml
 ./poc/other/fusion_builder-2f881298-23f3-471c-b6f1-ebaf72d7180e.yaml
 ./poc/other/fusion_builder-35b3a82a-4391-41b0-b434-691743c5ff4d.yaml
+./poc/other/fusion_builder-5be00dfe-c7d4-4dfb-ad54-7076ba7914b5.yaml
 ./poc/other/fusion_builder-5bef5bd3-8ec9-4a5b-bcdd-98952c7ef390.yaml
 ./poc/other/fusion_builder-5ca35c9d-a7e0-4442-82d5-5040a3443c2b.yaml
 ./poc/other/fusion_builder-5dc72d78-d47c-4b36-8d69-8672e15ddf8c.yaml
@@ -902067,6 +902105,7 @@
 ./poc/other/gamipress-1b097ab2-7675-4409-b22a-ad70cee35ab1.yaml
 ./poc/other/gamipress-1d41c6be-cd59-41df-a9a3-c30e22e67afb.yaml
 ./poc/other/gamipress-2d7be70b-ac33-4fc2-a627-52f238c2011e.yaml
+./poc/other/gamipress-2f46ef38-0a32-44fa-969e-266e14750ed4.yaml
 ./poc/other/gamipress-3006261b-a09e-4cff-b49f-49e992c6fe0b.yaml
 ./poc/other/gamipress-3b3249f11a342059ae2f62a2a4fb4349.yaml
 ./poc/other/gamipress-3ba1100e-8669-4105-b8d7-27c0b81c0856.yaml
@@ -933594,6 +933633,7 @@
 ./poc/other/make_an_offer_widget_3.yaml
 ./poc/other/make_column_clickable_elementor-781ead7a-f6d3-4fa8-b9aa-fd089e5cfd2b.yaml
 ./poc/other/make_paths_relative-85317781-7e77-4a78-af67-0a1dce39364c.yaml
+./poc/other/make_paths_relative-d87a6b65-92b8-47ed-be7e-87ff6fcb01ff.yaml
 ./poc/other/make_section_column_clickable_elementor-9bb50e66-2849-458b-9e2d-fc3f487d47cb.yaml
 ./poc/other/makeaholic-7053978d-4780-4532-b504-265b60d1911c.yaml
 ./poc/other/makeaholic-f40c1c43-5e64-4b11-9fef-52501504bfe9.yaml
@@ -942793,12 +942833,14 @@
 ./poc/other/mp3_music_player_by_sonaar-082dd8b3-da2e-492c-9fc0-44a261df4ba4.yaml
 ./poc/other/mp3_music_player_by_sonaar-179094a4-a243-4ce7-8a8d-aa439fe5c223.yaml
 ./poc/other/mp3_music_player_by_sonaar-261aad1e-43fc-4927-a97d-85a001863023.yaml
+./poc/other/mp3_music_player_by_sonaar-33976b84-c6cb-4e11-a5e9-2f6722ae1970.yaml
 ./poc/other/mp3_music_player_by_sonaar-43adc9dd-1780-440f-90c2-ff05a22eb084.yaml
 ./poc/other/mp3_music_player_by_sonaar-547325ad-0b01-42d5-b47c-362044587395.yaml
 ./poc/other/mp3_music_player_by_sonaar-5947b347-75e6-40a2-a7bc-b9b2a44121c2.yaml
 ./poc/other/mp3_music_player_by_sonaar-5e4b0fa4-51b7-4892-9087-30618900e069.yaml
 ./poc/other/mp3_music_player_by_sonaar-5e722b30-f136-4f57-a248-cf9cdd499552.yaml
 ./poc/other/mp3_music_player_by_sonaar-6bcb9d95-acb4-4405-b785-1e5eace10dc9.yaml
+./poc/other/mp3_music_player_by_sonaar-756ed286-3027-4cbd-ac2e-d021c54b957e.yaml
 ./poc/other/mp3_music_player_by_sonaar-7ec14923-0f68-45e8-8d99-9921c5928ac4.yaml
 ./poc/other/mp3_music_player_by_sonaar-861d0218-0f0f-4299-a0ff-854832348457.yaml
 ./poc/other/mp3_music_player_by_sonaar-94ac1846-e992-41ea-bdf6-a8be0e0b01e4.yaml
@@ -979133,6 +979175,7 @@
 ./poc/other/rsvpmaker-44373541-adc5-4aa0-abde-0693f2760afb.yaml
 ./poc/other/rsvpmaker-49cba54d19d48362186c4d1942251101.yaml
 ./poc/other/rsvpmaker-49cba54d19d48362186c4d1942251101_2.yaml
+./poc/other/rsvpmaker-5f681f7d-2ec1-4ac1-9ecb-ee8193553899.yaml
 ./poc/other/rsvpmaker-6031edec-4274-4e42-9e3a-ce0c94958b17.yaml
 ./poc/other/rsvpmaker-647cc71d-4d3a-4722-b498-baaee2450809.yaml
 ./poc/other/rsvpmaker-6709f9b0-0915-4361-9fb0-1f2696e26c2f.yaml
@@ -1005516,6 +1005559,7 @@
 ./poc/other/thegem_elementor-074e8e37-147d-47ea-93ed-652d7de7be9e.yaml
 ./poc/other/thegem_elementor-17d295d6-c594-4342-8be7-37f472a6310c.yaml
 ./poc/other/thegem_elementor-2d2f543b-ade7-4908-ac8a-e46a1d59d481.yaml
+./poc/other/thegem_elementor-35d90363-5828-437a-873a-a1eca72064f9.yaml
 ./poc/other/thegem_elementor-3942bba9-3c3a-47bf-9a53-95376917d6bb.yaml
 ./poc/other/thegem_elementor-8094e72e-1a9d-40da-95fb-14e341ce9ac1.yaml
 ./poc/other/thegem_elementor-8d45640a-859a-488c-b134-3c260d3d3078.yaml
@@ -1028918,6 +1028962,7 @@
 ./poc/other/woo_notification-3d12b88b-d58f-4a37-8de4-aec66b5108a1.yaml
 ./poc/other/woo_one_click_upsell_funnel-4c10d6cb-e0a7-4b8d-b50f-e23885355872.yaml
 ./poc/other/woo_order_export_lite-0b395777-2e2a-4dc3-9b0c-ce4c9d22d7e9.yaml
+./poc/other/woo_order_export_lite-15bb4303-914b-43be-bd41-cf2b1b8fa0e3.yaml
 ./poc/other/woo_order_export_lite-2628f9dd-a020-49e6-bcea-f839e1d1a8a0.yaml
 ./poc/other/woo_order_export_lite-2e9291e8-b4f5-4fd1-aded-4690f82f6905.yaml
 ./poc/other/woo_order_export_lite-38f950b7-e3a0-4e05-a8b0-9cc6b6c66b0c.yaml
@@ -1044152,6 +1044197,7 @@
 ./poc/remote_code_execution/CVE-2026-131774-woocommerce_fortnox_integration-376d9ed2-44c8-4ff6-924c-71e2d3ec86d3.yaml
 ./poc/remote_code_execution/CVE-2026-131779-flexible_quantity_measurement_price_calculator_for_woocommerce-24ba1a4d-f1e9-4bb5-a2b7-a7e3a783f926.yaml
 ./poc/remote_code_execution/CVE-2026-132063-2c2p_redirect_api_for_woocommerce-716e3230-089e-4c18-8c31-9307bb049079.yaml
+./poc/remote_code_execution/CVE-2026-132205-yith_woocommerce_subscription-1c2836a0-bd3d-4f76-96c0-2c5a8c88755d.yaml
 ./poc/remote_code_execution/CVE-2026-132222-print_google_cloud_print_gcp_woocommerce-da805620-ce11-46a6-8639-b90f3e485bf3.yaml
 ./poc/remote_code_execution/CVE-2026-133366-custom_payment_gateways_woocommerce-4aab0957-d1f6-4467-89d9-c67cc000fdb9.yaml
 ./poc/remote_code_execution/CVE-2026-133412-extra_product_options_for_woocommerce-c0352e50-3c0c-4f3e-b5b2-d438f845852f.yaml
@@ -1064860,6 +1064906,7 @@
 ./poc/remote_code_execution/yith_woocommerce_stripe-3b34a0c6-3573-48c7-8edb-c9cf9503da06.yaml
 ./poc/remote_code_execution/yith_woocommerce_stripe-b948574a-0aab-4596-83e6-04be21f78bc1.yaml
 ./poc/remote_code_execution/yith_woocommerce_stripe-f002d061-4e9d-49be-9d4c-c470ec97f653.yaml
+./poc/remote_code_execution/yith_woocommerce_subscription-1c2836a0-bd3d-4f76-96c0-2c5a8c88755d.yaml
 ./poc/remote_code_execution/yith_woocommerce_subscription-3b34a0c6-3573-48c7-8edb-c9cf9503da06.yaml
 ./poc/remote_code_execution/yith_woocommerce_subscription-b948574a-0aab-4596-83e6-04be21f78bc1.yaml
 ./poc/remote_code_execution/yith_woocommerce_subscription-cc8f06a0-8a7e-49ea-bd40-80a476434801.yaml
@@ -1072356,6 +1072403,7 @@
 ./poc/social/CVE-2026-136100-branded_social_images-39e54aed-7dd0-40fa-a363-757ede0f6827.yaml
 ./poc/social/CVE-2026-138536-instagram_widget_by_wpzoom-d1533a97-22d9-4637-ad0e-36ecdcb2028c.yaml
 ./poc/social/CVE-2026-1393-add_google_social_profiles_to_knowledge_graph_box-19339b9f-8242-44a5-8239-7ef347ffbaad.yaml
+./poc/social/CVE-2026-149709-social_networks_auto_poster_facebook_twitter_g-32e18721-8123-4d23-9623-39b75627f8b0.yaml
 ./poc/social/CVE-2026-15452-instagram_feed-33f1d8b9-3561-4347-8267-8c36d4c9071f.yaml
 ./poc/social/CVE-2026-16261-login_social-054da118-b268-4dbf-80d3-5ff885f00500.yaml
 ./poc/social/CVE-2026-16570-social_networks_auto_poster_facebook_twitter_g-b2a54178-1ba2-4769-884d-3346ffc0a6df.yaml
@@ -1077051,6 +1077099,7 @@
 ./poc/social/social_networks_auto_poster_facebook_twitter_g-15f00b65-8304-4132-a2cf-8145444ecfb1.yaml
 ./poc/social/social_networks_auto_poster_facebook_twitter_g-2f715a80-ec70-4f1e-8ec9-c6f70173e5d7.yaml
 ./poc/social/social_networks_auto_poster_facebook_twitter_g-306b23ee-7dcb-4281-a218-21168998c4b9.yaml
+./poc/social/social_networks_auto_poster_facebook_twitter_g-32e18721-8123-4d23-9623-39b75627f8b0.yaml
 ./poc/social/social_networks_auto_poster_facebook_twitter_g-3709465d-6d67-45bd-abb9-4875065b8129.yaml
 ./poc/social/social_networks_auto_poster_facebook_twitter_g-3ebff73e-1108-4049-9f0e-95a91a7f118d.yaml
 ./poc/social/social_networks_auto_poster_facebook_twitter_g-418e1f3b-ca99-4576-add9-d6134ba3869d.yaml
@@ -1094702,6 +1094751,7 @@
 ./poc/sql/CVE-2026-125825-computer_repair_shop-ea8cbd04-3dc5-41db-9e99-c2aecb8b8b2f.yaml
 ./poc/sql/CVE-2026-125830-belingogeo-290a72b6-37f3-4a5b-aa23-f99a380d3db1.yaml
 ./poc/sql/CVE-2026-125838-quality-922b27d2-71db-439d-81a7-f0d8ad3b2b28.yaml
+./poc/sql/CVE-2026-125989-event_post-db5da3aa-e6e4-490f-803c-e1b15ca2af8b.yaml
 ./poc/sql/CVE-2026-126009-guest_author_name-db7de2da-c42e-448a-ba98-67fa34954ab4.yaml
 ./poc/sql/CVE-2026-126029-wpzoom_elementor_addons-f25b6009-0edb-4acd-97a3-c24e6e51fecc.yaml
 ./poc/sql/CVE-2026-126039-hide_my_wp-5ac81b2e-b178-4117-a5ed-bc888067dbe0.yaml
@@ -1094949,6 +1094999,7 @@
 ./poc/sql/CVE-2026-15256-ninja_forms-c298c81c-a973-4239-b48a-36b9fbedbe25.yaml
 ./poc/sql/CVE-2026-15267-taskbuilder-746eec41-e8d2-4c51-b63e-726eeadbb2ab.yaml
 ./poc/sql/CVE-2026-15272-w2dc-317e155b-5d7b-447b-93db-65b5f242a66d.yaml
+./poc/sql/CVE-2026-152857-vikappointments-4cb12e99-4836-4134-88f7-590adb747038.yaml
 ./poc/sql/CVE-2026-15291-chat_help-91654765-6631-4eb4-9971-32b7db7933e1.yaml
 ./poc/sql/CVE-2026-15334-cozy_addons-2daddb7a-0ea7-4d11-8699-1982e336120f.yaml
 ./poc/sql/CVE-2026-15335-booking_package-8bc86a29-cb1f-4711-925c-51dbbf682477.yaml
@@ -1105891,6 +1105942,7 @@
 ./poc/sql/event_notifier-181be35c-0aec-48b0-a43b-181284cdb2e2.yaml
 ./poc/sql/event_notifier-181be35c-0aec-48b0-a43b-181284cdb2e2_1.yaml
 ./poc/sql/event_organiser-00943fa8-6794-4b6b-adb8-8219482808d5.yaml
+./poc/sql/event_post-db5da3aa-e6e4-490f-803c-e1b15ca2af8b.yaml
 ./poc/sql/event_registration-adb87ef2-8741-4144-b414-56e82dd35c89.yaml
 ./poc/sql/event_registration-adb87ef2-8741-4144-b414-56e82dd35c89_1.yaml
 ./poc/sql/event_registration_calendar_by_vcita-e8cadb97-2f3e-4b00-ad00-118cf23d1592.yaml
@@ -1120746,6 +1120798,7 @@
 ./poc/sql/views-for-wpforms-lite-feeee6243e2c0dd8545fdb4bfc1c6f95.yaml
 ./poc/sql/views-for-wpforms-lite-feeee6243e2c0dd8545fdb4bfc1c6f95_3.yaml
 ./poc/sql/views_for_ninja_forms-635ce6ae-b46e-4210-b46a-57863dba07c2.yaml
+./poc/sql/vikappointments-4cb12e99-4836-4134-88f7-590adb747038.yaml
 ./poc/sql/vikappointments-cfa2b236-c0aa-4c6d-ab47-887262e28adb.yaml
 ./poc/sql/vikbooking-0db0fd9c-c54d-40e0-9570-fe254c0cc96f.yaml
 ./poc/sql/vikbooking-0e45ea3efdedbb71dbcc80b851933997.yaml
@@ -1156112,6 +1156165,7 @@
 ./poc/wordpress/CVE-2026-123092-wp_remote_users_sync-aa0ed0e8-ba49-4628-af83-63f8ae548d43.yaml
 ./poc/wordpress/CVE-2026-123093-wp_remote_users_sync-09dd3760-6b9f-4c0a-bfdc-bf678c53221f.yaml
 ./poc/wordpress/CVE-2026-123097-wp_remote_users_sync-7dc4d8eb-7d1d-42ad-aadf-c2f2ef779bea.yaml
+./poc/wordpress/CVE-2026-123126-export_wp_page_to_static_html-c2a6657d-631c-4403-8a0c-0902bacfe075.yaml
 ./poc/wordpress/CVE-2026-123460-wp_file_upload-4db88c63-4665-436e-84bd-f77bad651b66.yaml
 ./poc/wordpress/CVE-2026-123481-wpextended-fd9d36c2-41c8-430f-b1ff-1e654e45eec6.yaml
 ./poc/wordpress/CVE-2026-1235-wp_e_commerce-8bc861b2-1e8a-42be-b70b-e9f9224bd8bb.yaml
@@ -1156133,6 +1156187,7 @@
 ./poc/wordpress/CVE-2026-12404-nex_forms_express_wp_form_builder-ecf39f38-a476-47a8-a632-986b851895a6.yaml
 ./poc/wordpress/CVE-2026-12406-wp_user_frontend-0049583a-0ad3-45e4-a29e-4b8c33d09857.yaml
 ./poc/wordpress/CVE-2026-124072-wp_user_frontend-c10ba276-cf8d-49ce-b66c-81b64a6ec780.yaml
+./poc/wordpress/CVE-2026-124076-wp_affiliate_disclosure-b9de57f4-6d80-4bde-9eb3-2bf6ba649211.yaml
 ./poc/wordpress/CVE-2026-12418-wp_user_frontend-8f66e25f-b67e-4227-95fe-69b40551af61.yaml
 ./poc/wordpress/CVE-2026-124214-wp_data_access-bb686505-ba3b-4d1b-9c6e-84d8acfbde21.yaml
 ./poc/wordpress/CVE-2026-124251-wpide-1134c44c-d4d9-4f75-80f9-e6d7cfafebec.yaml
@@ -1156300,6 +1156355,7 @@
 ./poc/wordpress/CVE-2026-132198-wp_google_maps-4f4760cd-d5c3-41da-b835-1699efdb6849.yaml
 ./poc/wordpress/CVE-2026-132201-wordpress_tooltips-8d935dde-6fe5-4f0d-8baf-7eb220691677.yaml
 ./poc/wordpress/CVE-2026-132223-wp_dashboard_notes-afd4d208-689a-4e03-9713-6d03ed2dc3ee.yaml
+./poc/wordpress/CVE-2026-132228-wordpress_popup-f763e5fb-effe-4b15-a4e1-711341808d3c.yaml
 ./poc/wordpress/CVE-2026-132253-wpdatatables-cde06127-d6f2-43fd-89ac-e48152c4ba96.yaml
 ./poc/wordpress/CVE-2026-13247-logo_slider_wp-dd321fd7-1f3a-4d1c-b832-69423a35fad5.yaml
 ./poc/wordpress/CVE-2026-132618-optimole_wp-50f5422b-aaa0-4ffa-8e3c-0eb4c2cde1d9.yaml
@@ -1156396,6 +1156452,7 @@
 ./poc/wordpress/CVE-2026-136591-wp_travel_engine-46da6f46-a5ff-4174-a72f-443fcadded7f.yaml
 ./poc/wordpress/CVE-2026-136599-cubewp_framework-e83984da-7098-4bbb-90ac-e1b89ffafb7b.yaml
 ./poc/wordpress/CVE-2026-136603-wp_first_letter_avatar-f0aea336-d694-41dc-b061-6fcaa3a79aee.yaml
+./poc/wordpress/CVE-2026-136605-wp_extra-edee32b5-f0b5-4fc8-9a41-02cf78b8a1ad.yaml
 ./poc/wordpress/CVE-2026-136859-wp_spell_check-e9c4e451-78e2-479e-b228-96a54bec31dd.yaml
 ./poc/wordpress/CVE-2026-136867-wpforo-a07d5aa8-0eb7-4cb4-9c50-2e9c6d42ba3a.yaml
 ./poc/wordpress/CVE-2026-136889-wp_data_access-f850111b-5e3a-4a05-bad8-f6e333839406.yaml
@@ -1156543,6 +1156600,7 @@
 ./poc/wordpress/CVE-2026-15149-wp_hotel_booking-b4fc93e3-09fe-427c-a21c-d952a05902d1.yaml
 ./poc/wordpress/CVE-2026-15152-wp_hotel_booking-0c4d61ad-2375-4e5c-b047-cb345388f5e9.yaml
 ./poc/wordpress/CVE-2026-15153-wp_hotel_booking-1d0d562f-cf21-487b-8386-066d24bdbb13.yaml
+./poc/wordpress/CVE-2026-151637-wpzoom_portfolio-f93d35b8-bb18-4731-9e73-0ad0acce7b49.yaml
 ./poc/wordpress/CVE-2026-15212-wpo365_login-51d0ba58-614e-4284-ae0b-b0b76fc5c46d.yaml
 ./poc/wordpress/CVE-2026-15233-wp_nested_pages-99908c52-b236-494f-aeb6-3b1dfaae1305.yaml
 ./poc/wordpress/CVE-2026-15260-geo_my_wp-f03dd6f4-44ca-4afe-b3fa-8770fca8a067.yaml
@@ -1161321,6 +1161379,7 @@
 ./poc/wordpress/export_wp_page_to_static_html-598e2c2e-7dd5-435e-a366-6c7569243f2a_1.yaml
 ./poc/wordpress/export_wp_page_to_static_html-7781e20b-c258-4bfd-9050-75a50a335628.yaml
 ./poc/wordpress/export_wp_page_to_static_html-7781e20b-c258-4bfd-9050-75a50a335628_1.yaml
+./poc/wordpress/export_wp_page_to_static_html-c2a6657d-631c-4403-8a0c-0902bacfe075.yaml
 ./poc/wordpress/export_wp_page_to_static_html-c5ac4ad0-4fcf-4cb7-980c-162a561ab1ff.yaml
 ./poc/wordpress/export_wp_page_to_static_html-c5ac4ad0-4fcf-4cb7-980c-162a561ab1ff_1.yaml
 ./poc/wordpress/export_wp_page_to_static_html-cd28ac3c-aaef-49e3-843d-8532404703c9.yaml
@@ -1172288,6 +1172347,7 @@
 ./poc/wordpress/wordpress_popup-e74be387-1413-49c5-91c6-66e620562b42.yaml
 ./poc/wordpress/wordpress_popup-ebd96d9c-c1ab-4a53-a52a-9fc2541482f2.yaml
 ./poc/wordpress/wordpress_popup-f26c0279-0b51-40a8-8d11-6f2cbb21e59a.yaml
+./poc/wordpress/wordpress_popup-f763e5fb-effe-4b15-a4e1-711341808d3c.yaml
 ./poc/wordpress/wordpress_processing_embed-3cc196c8-1f8f-4ddd-9f27-45d318895b91.yaml
 ./poc/wordpress/wordpress_sentinel-a691a44d-0a33-4f13-9afe-255c557ee10f.yaml
 ./poc/wordpress/wordpress_sentinel-b2642726-a878-46d1-9c17-a4c8f4d5e315.yaml
@@ -1194299,6 +1194359,7 @@
 ./poc/wordpress/wp_affiliate_disclosure-39fb0499-9ab4-4a2f-b0db-ece86bcf4d42.yaml
 ./poc/wordpress/wp_affiliate_disclosure-3fda31fa-efc9-44b9-99ba-9e3e23aa2ee0.yaml
 ./poc/wordpress/wp_affiliate_disclosure-5e38ee27-30a4-45be-bab6-a3e65ada215f.yaml
+./poc/wordpress/wp_affiliate_disclosure-b9de57f4-6d80-4bde-9eb3-2bf6ba649211.yaml
 ./poc/wordpress/wp_affiliate_links-ba4638be-29d3-4638-84d3-6a9d540bfa33.yaml
 ./poc/wordpress/wp_affiliate_platform-055a891b-ee05-431f-aaff-612b3fd1513d.yaml
 ./poc/wordpress/wp_affiliate_platform-24142bf8-15e7-460d-83a3-52dc57537498.yaml
@@ -1195451,6 +1195512,7 @@
 ./poc/wordpress/wp_extra-87e3dd5e-0d77-4d78-8171-0beaf9482699.yaml
 ./poc/wordpress/wp_extra-93c10a58-c5f2-440b-a88e-5314143fdd90.yaml
 ./poc/wordpress/wp_extra-ed5c433b-eaab-4716-8749-2a5598a1dbb9.yaml
+./poc/wordpress/wp_extra-edee32b5-f0b5-4fc8-9a41-02cf78b8a1ad.yaml
 ./poc/wordpress/wp_extra_fields-90f74376-07b2-4d4c-8d7b-35b92de1adf6.yaml
 ./poc/wordpress/wp_extra_file_types-ae397949-12d2-4323-871e-4fd4f14f35c6.yaml
 ./poc/wordpress/wp_facebook_feed-01878991-37c7-4c7b-b68c-d59ca66521e7.yaml
@@ -1203881,6 +1203943,7 @@
 ./poc/wordpress/wpzoom_portfolio-84cb907c-bd6b-4031-96a1-8a6de71923e0_1.yaml
 ./poc/wordpress/wpzoom_portfolio-dfadfbab-0f63-430f-bc8f-62a43b440a1f.yaml
 ./poc/wordpress/wpzoom_portfolio-f4213452-33f7-46d4-ab4a-544a9bef475a.yaml
+./poc/wordpress/wpzoom_portfolio-f93d35b8-bb18-4731-9e73-0ad0acce7b49.yaml
 ./poc/wordpress/wpzoom_portfolio-fbc3643c-6116-42d3-b309-2e6aeedfbe4f.yaml
 ./poc/wordpress/wpzoom_shortcodes-2cc03aa9-ad3d-4abb-9c22-cb40875ece47.yaml
 ./poc/wordpress/wpzoom_shortcodes-d2a95c6f-7248-4805-af86-11fd536b5d8d.yaml
