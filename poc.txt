@@ -381573,6 +381573,7 @@
 ./poc/cve/CVE-2023-28432_7.yaml
 ./poc/cve/CVE-2023-28432_8.yaml
 ./poc/cve/CVE-2023-28432_9.yaml
+./poc/cve/CVE-2023-28434.yaml
 ./poc/cve/CVE-2023-28435.yaml
 ./poc/cve/CVE-2023-2843_1.yaml
 ./poc/cve/CVE-2023-2843_2.yaml
@@ -664504,6 +664505,7 @@
 ./poc/cve/CVE-2026-12626-bookly_responsive_appointment_booking_tool-56c5e045-e91c-4517-8164-a21c3e99623b.yaml
 ./poc/cve/CVE-2026-1263-webling-bd8fbe0d-0709-4fa2-9294-393ddcd05b22.yaml
 ./poc/cve/CVE-2026-126342-wpforms_lite-778cae4c-f864-4f84-9f6a-3ebe0dadec36.yaml
+./poc/cve/CVE-2026-126380.yaml
 ./poc/cve/CVE-2026-126537-ninja_forms_uploads-3670e2aa-6d8e-4ba5-ab65-49bd2a3dcacc.yaml
 ./poc/cve/CVE-2026-12654-woo_stripe_payment-45185f25-9a1f-411d-9d2a-295b5ceb5629.yaml
 ./poc/cve/CVE-2026-12657-latepoint-09588c2a-1631-4924-8277-d47f096493c5.yaml
@@ -669463,6 +669465,7 @@
 ./poc/cve/CVE-2026-22739_7.yaml
 ./poc/cve/CVE-2026-22739_8.yaml
 ./poc/cve/CVE-2026-22739_9.yaml
+./poc/cve/CVE-2026-22765.yaml
 ./poc/cve/CVE-2026-2277-rexcrawler-2a17f466-bc4b-4668-8ff9-e8b316e3b5b7.yaml
 ./poc/cve/CVE-2026-2277-rexcrawler-2a17f466-bc4b-4668-8ff9-e8b316e3b5b7_1.yaml
 ./poc/cve/CVE-2026-22777.yaml
@@ -1031938,6 +1031941,7 @@
 ./poc/other/wykop_2.yaml
 ./poc/other/wykop_3.yaml
 ./poc/other/wyse-devmgr.yaml
+./poc/other/wyse_management_suite.yaml
 ./poc/other/wysija-newsletters-0bf7b166a402348ceecee4b3a4a40f66.yaml
 ./poc/other/wysija-newsletters-0bf7b166a402348ceecee4b3a4a40f66_1.yaml
 ./poc/other/wysija-newsletters-0bf7b166a402348ceecee4b3a4a40f66_3.yaml
