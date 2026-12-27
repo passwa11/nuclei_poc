@@ -662447,6 +662447,7 @@
 ./poc/cve/CVE-2026-110292-payplug-86fd7044-7ffb-41a8-bba4-f7dd01710689.yaml
 ./poc/cve/CVE-2026-1103-aiktp-84846d95-792d-4569-b0eb-876d82d0beee.yaml
 ./poc/cve/CVE-2026-110305-acf_extended-47eb0b74-66b0-4d7a-a57f-503de1b02abd.yaml
+./poc/cve/CVE-2026-110355.yaml
 ./poc/cve/CVE-2026-110360-ajax_search_lite-a9b6b136-50f3-4c82-8a6c-23277aef0b92.yaml
 ./poc/cve/CVE-2026-110361-infinite_uploads-859426fa-1c1a-4f82-a5a7-f94e11ee1d42.yaml
 ./poc/cve/CVE-2026-110362-planetstudio_payment_gateway-951570f4-9895-4b97-bf6f-4cfa722ba397.yaml
@@ -664581,6 +664582,7 @@
 ./poc/cve/CVE-2026-127002-rsvp-e2321240-d1cd-45ec-8389-0a158b12bd59.yaml
 ./poc/cve/CVE-2026-127003-rsvp-d738de6a-a76a-4b66-a59f-223e6561b500.yaml
 ./poc/cve/CVE-2026-127006-cartasi_x_pay-f03caa58-cff8-44c5-8e0d-fc9f9d6fc84b.yaml
+./poc/cve/CVE-2026-127006.yaml
 ./poc/cve/CVE-2026-127007-cartasi_x_pay-4ca5ad0e-79ce-4acc-bd4c-45e591da5d3d.yaml
 ./poc/cve/CVE-2026-127011-foxtool-07a99e43-77a1-4d29-a768-24ad776a8922.yaml
 ./poc/cve/CVE-2026-127021-flamix_bitrix24_and_woo_products_sync-d8cab5d9-b59e-41cd-8d1f-75c2399b76c2.yaml
