@@ -27943,6 +27943,7 @@
 ./poc/auth/openclaw-weak-tokens_1.yaml
 ./poc/auth/openclaw-ws-no-auth.yaml
 ./poc/auth/openclaw-ws-no-auth_1.yaml
+./poc/auth/opencloud-caldav-auth-bypass.yaml
 ./poc/auth/openemr-default-login-9269.yaml
 ./poc/auth/openemr-default-login-9269_1.yaml
 ./poc/auth/openemr-default-login-9269_2.yaml
