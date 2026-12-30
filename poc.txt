@@ -661490,6 +661490,7 @@
 ./poc/cve/CVE-2026-102564-anywhere_elementor-15ee70d7-1e55-46a3-9b4c-5b04fa7fea04.yaml
 ./poc/cve/CVE-2026-102565-ba_book_everything-16836d06-e248-4653-bc12-e193e6f9e6bf.yaml
 ./poc/cve/CVE-2026-102657.yaml
+./poc/cve/CVE-2026-102738.yaml
 ./poc/cve/CVE-2026-102764.yaml
 ./poc/cve/CVE-2026-102772-cmb2-338d824c-e99a-48c2-8844-4ca1104b5143.yaml
 ./poc/cve/CVE-2026-102774-suredash-a8b5b389-85f4-4cc5-9796-55b611af7916.yaml
@@ -662184,6 +662185,7 @@
 ./poc/cve/CVE-2026-108073-surecart-e58afab1-90fc-4969-9812-83265a7cf46a.yaml
 ./poc/cve/CVE-2026-108092-blog2social-b394ee3e-fc1c-40b5-b3c5-a9b5e44a7a14.yaml
 ./poc/cve/CVE-2026-1081-set_bulk_post_categories-9503f908-ead2-4c34-89b9-1e2348b90f3c.yaml
+./poc/cve/CVE-2026-108107.yaml
 ./poc/cve/CVE-2026-108123-wp_booking_system-a86fab4a-71ec-4006-96f0-46202de2f389.yaml
 ./poc/cve/CVE-2026-108123.yaml
 ./poc/cve/CVE-2026-108124-wp_post_author-5be69f3a-1639-4572-9873-4715b2946346.yaml
@@ -663552,6 +663554,7 @@
 ./poc/cve/CVE-2026-119634-wp_user_frontend-c747246a-8d3b-4b9f-866a-dece3628cd99.yaml
 ./poc/cve/CVE-2026-119635-groundhogg-2763afc5-0c1c-4557-8638-4d0f61717a7a.yaml
 ./poc/cve/CVE-2026-11964-user_registration-cfa6bc4b-7fc8-40c7-bfca-18410f6cd615.yaml
+./poc/cve/CVE-2026-11964.yaml
 ./poc/cve/CVE-2026-119643-memberfindme-3eba6eb2-ef1b-4819-a95c-43781ae828a8.yaml
 ./poc/cve/CVE-2026-11965-user_registration-4c7b4361-75ac-4f09-9f69-afb5898cff0c.yaml
 ./poc/cve/CVE-2026-11966-user_registration-69347507-b9fe-4334-a428-e874173ddbb8.yaml
@@ -667752,6 +667755,7 @@
 ./poc/cve/CVE-2026-15606-acf_frontend_form_element-e5aa9b71-67e4-4049-8dd4-23b76dbd87bb.yaml
 ./poc/cve/CVE-2026-15609-bridge-0edbb65e-d80c-47b6-875a-7b0d6bec9554.yaml
 ./poc/cve/CVE-2026-15610-chatbot-e905d146-66bf-4d6d-b2f5-fd3f862101af.yaml
+./poc/cve/CVE-2026-156125.yaml
 ./poc/cve/CVE-2026-15644-powerkit-ae04e9f2-0260-44bd-9439-cabf9d00fc2c.yaml
 ./poc/cve/CVE-2026-15645-powerkit-5b33aa60-ac20-42c3-a3ab-b29ddfe2284a.yaml
 ./poc/cve/CVE-2026-15646-brands_for_woocommerce-8fa3bcb9-df3e-4042-a28b-3d09bfebeebc.yaml
@@ -771814,6 +771818,7 @@
 ./poc/nodejs/npmjs_1.yaml
 ./poc/nodejs/npmjs_2.yaml
 ./poc/nodejs/npmjs_3.yaml
+./poc/nodejs/npmplus.yaml
 ./poc/nodejs/npmrc-authtoken.yaml
 ./poc/nodejs/npmrc-authtoken_1.yaml
 ./poc/nodejs/npmrc-authtoken_1_1.yaml
@@ -994025,6 +994030,7 @@
 ./poc/other/snipe-it-installer_2.yaml
 ./poc/other/snipe-it-installer_3.yaml
 ./poc/other/snipe-it-installer_4.yaml
+./poc/other/snipe-it.yaml
 ./poc/other/snipeit-panel.yaml
 ./poc/other/snipeit-panel_1.yaml
 ./poc/other/snipeit-panel_1_1.yaml
@@ -1023124,6 +1023130,7 @@
 ./poc/other/warp-malware_1.yaml
 ./poc/other/warp-malware_2.yaml
 ./poc/other/warp-malware_3.yaml
+./poc/other/warpgate-panel.yaml
 ./poc/other/warriorforum.yaml
 ./poc/other/warriorforum_1.yaml
 ./poc/other/warriorforum_2.yaml
@@ -1039892,6 +1039899,7 @@
 ./poc/php/phpnow_1.yaml
 ./poc/php/phpnow_2.yaml
 ./poc/php/phpnow_3.yaml
+./poc/php/phpnuxbill.yaml
 ./poc/php/phpoa.yaml
 ./poc/php/phpoa_1.yaml
 ./poc/php/phpoa_2.yaml
